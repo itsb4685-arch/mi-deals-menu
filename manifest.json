@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "format": "MDM1",
+ "file": "menu.enc",
+ "updated": "Jan 2, 2027, 9:58 AM ET",
+ "generated": "2027-01-02T09:59:02.882289-05:00",
+ "bytes": 1153451,
+ "sha256": "ddf77b656ab1c8e038ceccf34c1c08ec13e0d042d5977afd72a3e6e88c111f51",
+ "published": 1798902049,
+ "alpr": {
+  "file": "alpr.enc",
+  "generated": "2027-01-01T15:05:02Z",
+  "cameras": 4330,
+  "bytes": 51226,
+  "sha256": "3f044a87db278dbeb70cebce01ec8c827bca45fb34010362dda0e84cccbceb27"
+ }
+}
